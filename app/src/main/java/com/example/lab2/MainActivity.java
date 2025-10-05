@@ -43,7 +43,7 @@ public class MainActivity extends AppCompatActivity {
         btnCount.setOnClickListener(v -> {
             String textToAnalyze = inputTextElement.getText().toString();
             if (textToAnalyze.trim().isEmpty()) {
-                Toast.makeText(MainActivity.this, "Будь ласка, введіть текст для аналізу", Toast.LENGTH_SHORT).show();
+                Toast.makeText(MainActivity.this, "Please, enter the text for analysis", Toast.LENGTH_SHORT).show();
                 resultLabel.setVisibility(View.INVISIBLE);
                 return;
             }
