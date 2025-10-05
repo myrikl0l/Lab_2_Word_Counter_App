@@ -1,0 +1,15 @@
+<resources>
+    <string name="app_name">Lab 2</string>
+    <string name="inputTextElementExampleValue">example</string>
+    <string name="mainLabelText">Input text below</string>
+    <string name="textOnButtonCount">Count</string>
+    <string name="textOnResultLabel">result</string>
+    <string name="textResultForResultLabel">Result: </string>
+
+    <string-array name="spinner_items">
+        <item>"Sentences"</item>
+        <item>"Words"</item>
+        <item>"Chars"</item>
+        <item>"Numbers"</item>
+    </string-array>
+</resources>
